@@ -21,13 +21,13 @@ jobs:
     steps:
       - name: Verify secret
         run: test -n "${{ secrets.COMMUNITY_STORE_PAT }}"
-      - uses: actions/checkout@v6
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
         with:
           repository: ${{ env.COMMUNITY_STORE_REPO }}
           token: ${{ secrets.COMMUNITY_STORE_PAT }}
           path: community-store
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           repository: NousResearch/hermes-agent
           ref: ${{ env.HERMES_REF }}

@@ -58,7 +58,7 @@ jobs:
           fi
 
       - name: Checkout upstream Hermes Agent
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: NousResearch/hermes-agent
           ref: ${{ env.EFFECTIVE_HERMES_REF }}

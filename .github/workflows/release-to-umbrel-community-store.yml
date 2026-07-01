@@ -47,10 +47,10 @@ jobs:
         run: test -n "${{ secrets.COMMUNITY_STORE_PAT }}"
 
       - name: Checkout packaging repo
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Checkout community store repo
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: ${{ env.COMMUNITY_STORE_REPO }}
           token: ${{ secrets.COMMUNITY_STORE_PAT }}
@@ -73,7 +73,7 @@ jobs:
           echo "image_tag=${image_tag}" >> "$GITHUB_OUTPUT"
 
       - name: Checkout upstream Hermes Agent
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: NousResearch/hermes-agent
           ref: ${{ steps.release.outputs.hermes_ref }}
